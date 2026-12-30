@@ -41,7 +41,7 @@ void loop(){
     
     int flag=0;
     while(flag==0){
-      for(int i=0; i<=sizeof(adminID); i++){
+      for(int i=0; i<10; i++){
         if(uid==adminID[i]){   
           //////////BEEP//////////
           digitalWrite(5, HIGH);
